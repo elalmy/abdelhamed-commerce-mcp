@@ -1,4 +1,6 @@
 # Abdelhamed Commerce MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-elalmy-abdelhamed-commerce-mcp-e8aee4fd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-elalmy-abdelhamed-commerce-mcp-e8aee4fd)
+
 
 [![Abdelhamed Commerce MCP server on Glama](https://glama.ai/mcp/servers/elalmy/abdelhamed-commerce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/elalmy/abdelhamed-commerce-mcp)
 [![CI](https://github.com/elalmy/abdelhamed-commerce-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/elalmy/abdelhamed-commerce-mcp/actions/workflows/ci.yml)
