@@ -1,5 +1,7 @@
 # Abdelhamed Commerce MCP
 
+[![Abdelhamed Commerce MCP server on Glama](https://glama.ai/mcp/servers/elalmy/abdelhamed-commerce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/elalmy/abdelhamed-commerce-mcp)
+
 An MCP server for online stores and ad tracking in Egypt and the GCC. It gives Claude, Cursor, VS Code and other MCP clients eight tools for the jobs that generic models get wrong: Arabic phone numbers, city names written ten different ways, amounts in Arabic words, and cash-on-delivery profit.
 
 It runs fully offline. No API key, no account, no network access.
