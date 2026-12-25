@@ -1,12 +1,17 @@
 # Abdelhamed Commerce MCP
 
 [![Abdelhamed Commerce MCP server on Glama](https://glama.ai/mcp/servers/elalmy/abdelhamed-commerce-mcp/badges/score.svg)](https://glama.ai/mcp/servers/elalmy/abdelhamed-commerce-mcp)
+[![CI](https://github.com/elalmy/abdelhamed-commerce-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/elalmy/abdelhamed-commerce-mcp/actions/workflows/ci.yml)
+[![Docker image version](https://img.shields.io/docker/v/elalmy/abdelhamed-commerce-mcp?sort=semver&label=Docker%20Hub&logo=docker)](https://hub.docker.com/r/elalmy/abdelhamed-commerce-mcp)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/elalmy/abdelhamed-commerce-mcp/blob/main/LICENSE)
 
 An MCP server for online stores and ad tracking in Egypt and the GCC. It gives Claude, Cursor, VS Code and other MCP clients eight tools for the jobs that generic models get wrong: Arabic phone numbers, city names written ten different ways, amounts in Arabic words, and cash-on-delivery profit.
 
 It runs fully offline. No API key, no account, no network access.
 
-Built and maintained by [Ahmed Abdelhamed](https://ahmed-abdelhamed.com/en/). [بالعربي](#بالعربي)
+**[Product page](https://ahmed-abdelhamed.com/en/abdelhamed-commerce-mcp/)** · **[Docker Hub](https://hub.docker.com/r/elalmy/abdelhamed-commerce-mcp)** · **[بالعربي](#بالعربي)**
+
+Built and maintained by [Ahmed Abdelhamed](https://ahmed-abdelhamed.com/en/).
 
 ## Quick start
 
@@ -109,4 +114,4 @@ Code: [MIT](https://github.com/elalmy/abdelhamed-commerce-mcp/blob/main/LICENSE)
 - "اكتب 12,750.50 ريال سعودي بالحروف لشيك"
 - "الأوردر بـ 600 جنيه والمنتج بـ 220 والشحن 65، والتأكيد 75% والتسليم 68%. أقصى تكلفة للأوردر في الإعلان كام؟"
 
-من عمل [أحمد عبد الحميد](https://ahmed-abdelhamed.com/).
+الشرح الكامل بالأمثلة في [صفحة السيرفر](https://ahmed-abdelhamed.com/abdelhamed-commerce-mcp/). من عمل [أحمد عبد الحميد](https://ahmed-abdelhamed.com/).
