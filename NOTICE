@@ -1,0 +1,11 @@
+The code is released under the MIT License (see LICENSE).
+
+data/lookup.json is a compact build of "Egypt & GCC Address and Phone
+Normalization for Ad Tracking" v1.0.0 by Ahmed Abdelhamed, licensed under
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Dataset: https://huggingface.co/datasets/elalmy/egypt-gcc-address-phone-normalization
+Credit link: https://ahmed-abdelhamed.com/en/gtm-arabic-normalizer/
+
+The mobile number patterns in the dataset come from libphonenumber metadata
+(https://github.com/google/libphonenumber), licensed under Apache License 2.0
+(https://www.apache.org/licenses/LICENSE-2.0).

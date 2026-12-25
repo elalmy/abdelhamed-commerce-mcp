@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.elalmy/abdelhamed-commerce-mcp",
+  "title": "Abdelhamed Commerce Toolkit",
+  "description": "Egypt & GCC store tools: phone and city normalization, ad match data, tafqeet, COD profit.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ahmed-abdelhamed.com/en/",
+  "repository": { "url": "https://github.com/elalmy/abdelhamed-commerce-mcp", "source": "github" },
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "docker.io/elalmy/abdelhamed-commerce-mcp:1.0.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{"country": "EG", "case": "local", "input": "01001234567", "expected_e164": "+201001234567", "is_valid_mobile": true}
+{"country": "EG", "case": "local_arabic_digits", "input": "٠١٠٠١٢٣٤٥٦٧", "expected_e164": "+201001234567", "is_valid_mobile": true}
+{"country": "EG", "case": "local_spaces", "input": "0100 123 4567", "expected_e164": "+201001234567", "is_valid_mobile": true}
+{"country": "EG", "case": "local_dashes", "input": "0100-1234567", "expected_e164": "+201001234567", "is_valid_mobile": true}
+{"country": "EG", "case": "e164", "input": "+201001234567", "expected_e164": "+201001234567", "is_valid_mobile": true}
+{"country": "EG", "case": "e164_spaces", "input": "+20 100 1234567", "expected_e164": "+201001234567", "is_valid_mobile": true}
+{"country": "EG", "case": "double_zero", "input": "00201001234567", "expected_e164": "+201001234567", "is_valid_mobile": true}
+{"country": "EG", "case": "dial_without_plus", "input": "201001234567", "expected_e164": "+201001234567", "is_valid_mobile": true}
+{"country": "EG", "case": "arabic_digits_intl", "input": "٠٠٢٠١٠٠١٢٣٤٥٦٧", "expected_e164": "+201001234567", "is_valid_mobile": true}
+{"country": "EG", "case": "hidden_direction_mark", "input": "‎+201001234567‏", "expected_e164": "+201001234567", "is_valid_mobile": true}
+{"country": "EG", "case": "parentheses", "input": "(+20) 1001234567", "expected_e164": "+201001234567", "is_valid_mobile": true}
+{"country": "EG", "case": "missing_trunk_zero", "input": "1001234567", "expected_e164": "+201001234567", "is_valid_mobile": true}
+{"country": "EG", "case": "trunk_after_dial", "input": "+20 (0)1001234567", "expected_e164": "+201001234567", "is_valid_mobile": true}
+{"country": "EG", "case": "too_short", "input": "0100123456", "expected_e164": "", "is_valid_mobile": false}
+{"country": "EG", "case": "too_long", "input": "010012345670", "expected_e164": "", "is_valid_mobile": false}
+{"country": "EG", "case": "not_a_number", "input": "لا يوجد", "expected_e164": "", "is_valid_mobile": false}
+{"country": "SA", "case": "local", "input": "0512345678", "expected_e164": "+966512345678", "is_valid_mobile": true}
+{"country": "SA", "case": "local_arabic_digits", "input": "٠٥١٢٣٤٥٦٧٨", "expected_e164": "+966512345678", "is_valid_mobile": true}
+{"country": "SA", "case": "local_spaces", "input": "0512 345 678", "expected_e164": "+966512345678", "is_valid_mobile": true}
+{"country": "SA", "case": "local_dashes", "input": "0512-345678", "expected_e164": "+966512345678", "is_valid_mobile": true}
+{"country": "SA", "case": "e164", "input": "+966512345678", "expected_e164": "+966512345678", "is_valid_mobile": true}
+{"country": "SA", "case": "e164_spaces", "input": "+966 512 345678", "expected_e164": "+966512345678", "is_valid_mobile": true}
+{"country": "SA", "case": "double_zero", "input": "00966512345678", "expected_e164": "+966512345678", "is_valid_mobile": true}
+{"country": "SA", "case": "dial_without_plus", "input": "966512345678", "expected_e164": "+966512345678", "is_valid_mobile": true}
+{"country": "SA", "case": "arabic_digits_intl", "input": "٠٠٩٦٦٥١٢٣٤٥٦٧٨", "expected_e164": "+966512345678", "is_valid_mobile": true}
+{"country": "SA", "case": "hidden_direction_mark", "input": "‎+966512345678‏", "expected_e164": "+966512345678", "is_valid_mobile": true}
+{"country": "SA", "case": "parentheses", "input": "(+966) 512345678", "expected_e164": "+966512345678", "is_valid_mobile": true}
+{"country": "SA", "case": "missing_trunk_zero", "input": "512345678", "expected_e164": "+966512345678", "is_valid_mobile": true}
+{"country": "SA", "case": "trunk_after_dial", "input": "+966 (0)512345678", "expected_e164": "+966512345678", "is_valid_mobile": true}
+{"country": "SA", "case": "too_short", "input": "051234567", "expected_e164": "", "is_valid_mobile": false}
+{"country": "SA", "case": "too_long", "input": "05123456780", "expected_e164": "", "is_valid_mobile": false}
+{"country": "SA", "case": "not_a_number", "input": "لا يوجد", "expected_e164": "", "is_valid_mobile": false}
+{"country": "AE", "case": "local", "input": "0501234567", "expected_e164": "+971501234567", "is_valid_mobile": true}
+{"country": "AE", "case": "local_arabic_digits", "input": "٠٥٠١٢٣٤٥٦٧", "expected_e164": "+971501234567", "is_valid_mobile": true}
+{"country": "AE", "case": "local_spaces", "input": "0501 234 567", "expected_e164": "+971501234567", "is_valid_mobile": true}
+{"country": "AE", "case": "local_dashes", "input": "0501-234567", "expected_e164": "+971501234567", "is_valid_mobile": true}
+{"country": "AE", "case": "e164", "input": "+971501234567", "expected_e164": "+971501234567", "is_valid_mobile": true}
+{"country": "AE", "case": "e164_spaces", "input": "+971 501 234567", "expected_e164": "+971501234567", "is_valid_mobile": true}
+{"country": "AE", "case": "double_zero", "input": "00971501234567", "expected_e164": "+971501234567", "is_valid_mobile": true}
+{"country": "AE", "case": "dial_without_plus", "input": "971501234567", "expected_e164": "+971501234567", "is_valid_mobile": true}
+{"country": "AE", "case": "arabic_digits_intl", "input": "٠٠٩٧١٥٠١٢٣٤٥٦٧", "expected_e164": "+971501234567", "is_valid_mobile": true}
+{"country": "AE", "case": "hidden_direction_mark", "input": "‎+971501234567‏", "expected_e164": "+971501234567", "is_valid_mobile": true}
+{"country": "AE", "case": "parentheses", "input": "(+971) 501234567", "expected_e164": "+971501234567", "is_valid_mobile": true}
+{"country": "AE", "case": "missing_trunk_zero", "input": "501234567", "expected_e164": "+971501234567", "is_valid_mobile": true}
+{"country": "AE", "case": "trunk_after_dial", "input": "+971 (0)501234567", "expected_e164": "+971501234567", "is_valid_mobile": true}
+{"country": "AE", "case": "too_short", "input": "050123456", "expected_e164": "", "is_valid_mobile": false}
+{"country": "AE", "case": "too_long", "input": "05012345670", "expected_e164": "", "is_valid_mobile": false}
+{"country": "AE", "case": "not_a_number", "input": "لا يوجد", "expected_e164": "", "is_valid_mobile": false}
+{"country": "KW", "case": "local", "input": "50012345", "expected_e164": "+96550012345", "is_valid_mobile": true}
+{"country": "KW", "case": "local_arabic_digits", "input": "٥٠٠١٢٣٤٥", "expected_e164": "+96550012345", "is_valid_mobile": true}
+{"country": "KW", "case": "local_spaces", "input": "500 123 45", "expected_e164": "+96550012345", "is_valid_mobile": true}
+{"country": "KW", "case": "local_dashes", "input": "500-12345", "expected_e164": "+96550012345", "is_valid_mobile": true}
+{"country": "KW", "case": "e164", "input": "+96550012345", "expected_e164": "+96550012345", "is_valid_mobile": true}
+{"country": "KW", "case": "e164_spaces", "input": "+965 500 12345", "expected_e164": "+96550012345", "is_valid_mobile": true}
+{"country": "KW", "case": "double_zero", "input": "0096550012345", "expected_e164": "+96550012345", "is_valid_mobile": true}
+{"country": "KW", "case": "dial_without_plus", "input": "96550012345", "expected_e164": "+96550012345", "is_valid_mobile": true}
+{"country": "KW", "case": "arabic_digits_intl", "input": "٠٠٩٦٥٥٠٠١٢٣٤٥", "expected_e164": "+96550012345", "is_valid_mobile": true}
+{"country": "KW", "case": "hidden_direction_mark", "input": "‎+96550012345‏", "expected_e164": "+96550012345", "is_valid_mobile": true}
+{"country": "KW", "case": "parentheses", "input": "(+965) 50012345", "expected_e164": "+96550012345", "is_valid_mobile": true}
+{"country": "KW", "case": "too_short", "input": "5001234", "expected_e164": "", "is_valid_mobile": false}
+{"country": "KW", "case": "too_long", "input": "500123450", "expected_e164": "", "is_valid_mobile": false}
+{"country": "KW", "case": "not_a_number", "input": "لا يوجد", "expected_e164": "", "is_valid_mobile": false}
+{"country": "QA", "case": "local", "input": "33123456", "expected_e164": "+97433123456", "is_valid_mobile": true}
+{"country": "QA", "case": "local_arabic_digits", "input": "٣٣١٢٣٤٥٦", "expected_e164": "+97433123456", "is_valid_mobile": true}
+{"country": "QA", "case": "local_spaces", "input": "331 234 56", "expected_e164": "+97433123456", "is_valid_mobile": true}
+{"country": "QA", "case": "local_dashes", "input": "331-23456", "expected_e164": "+97433123456", "is_valid_mobile": true}
+{"country": "QA", "case": "e164", "input": "+97433123456", "expected_e164": "+97433123456", "is_valid_mobile": true}
+{"country": "QA", "case": "e164_spaces", "input": "+974 331 23456", "expected_e164": "+97433123456", "is_valid_mobile": true}
+{"country": "QA", "case": "double_zero", "input": "0097433123456", "expected_e164": "+97433123456", "is_valid_mobile": true}
+{"country": "QA", "case": "dial_without_plus", "input": "97433123456", "expected_e164": "+97433123456", "is_valid_mobile": true}
+{"country": "QA", "case": "arabic_digits_intl", "input": "٠٠٩٧٤٣٣١٢٣٤٥٦", "expected_e164": "+97433123456", "is_valid_mobile": true}
+{"country": "QA", "case": "hidden_direction_mark", "input": "‎+97433123456‏", "expected_e164": "+97433123456", "is_valid_mobile": true}
+{"country": "QA", "case": "parentheses", "input": "(+974) 33123456", "expected_e164": "+97433123456", "is_valid_mobile": true}
+{"country": "QA", "case": "too_short", "input": "3312345", "expected_e164": "", "is_valid_mobile": false}
+{"country": "QA", "case": "too_long", "input": "331234560", "expected_e164": "", "is_valid_mobile": false}
+{"country": "QA", "case": "not_a_number", "input": "لا يوجد", "expected_e164": "", "is_valid_mobile": false}
+{"country": "BH", "case": "local", "input": "36001234", "expected_e164": "+97336001234", "is_valid_mobile": true}
+{"country": "BH", "case": "local_arabic_digits", "input": "٣٦٠٠١٢٣٤", "expected_e164": "+97336001234", "is_valid_mobile": true}
+{"country": "BH", "case": "local_spaces", "input": "360 012 34", "expected_e164": "+97336001234", "is_valid_mobile": true}
+{"country": "BH", "case": "local_dashes", "input": "360-01234", "expected_e164": "+97336001234", "is_valid_mobile": true}
+{"country": "BH", "case": "e164", "input": "+97336001234", "expected_e164": "+97336001234", "is_valid_mobile": true}
+{"country": "BH", "case": "e164_spaces", "input": "+973 360 01234", "expected_e164": "+97336001234", "is_valid_mobile": true}
+{"country": "BH", "case": "double_zero", "input": "0097336001234", "expected_e164": "+97336001234", "is_valid_mobile": true}
+{"country": "BH", "case": "dial_without_plus", "input": "97336001234", "expected_e164": "+97336001234", "is_valid_mobile": true}
+{"country": "BH", "case": "arabic_digits_intl", "input": "٠٠٩٧٣٣٦٠٠١٢٣٤", "expected_e164": "+97336001234", "is_valid_mobile": true}
+{"country": "BH", "case": "hidden_direction_mark", "input": "‎+97336001234‏", "expected_e164": "+97336001234", "is_valid_mobile": true}
+{"country": "BH", "case": "parentheses", "input": "(+973) 36001234", "expected_e164": "+97336001234", "is_valid_mobile": true}
+{"country": "BH", "case": "too_short", "input": "3600123", "expected_e164": "", "is_valid_mobile": false}
+{"country": "BH", "case": "too_long", "input": "360012340", "expected_e164": "", "is_valid_mobile": false}
+{"country": "BH", "case": "not_a_number", "input": "لا يوجد", "expected_e164": "", "is_valid_mobile": false}
+{"country": "OM", "case": "local", "input": "92123456", "expected_e164": "+96892123456", "is_valid_mobile": true}
+{"country": "OM", "case": "local_arabic_digits", "input": "٩٢١٢٣٤٥٦", "expected_e164": "+96892123456", "is_valid_mobile": true}
+{"country": "OM", "case": "local_spaces", "input": "921 234 56", "expected_e164": "+96892123456", "is_valid_mobile": true}
+{"country": "OM", "case": "local_dashes", "input": "921-23456", "expected_e164": "+96892123456", "is_valid_mobile": true}
+{"country": "OM", "case": "e164", "input": "+96892123456", "expected_e164": "+96892123456", "is_valid_mobile": true}
+{"country": "OM", "case": "e164_spaces", "input": "+968 921 23456", "expected_e164": "+96892123456", "is_valid_mobile": true}
+{"country": "OM", "case": "double_zero", "input": "0096892123456", "expected_e164": "+96892123456", "is_valid_mobile": true}
+{"country": "OM", "case": "dial_without_plus", "input": "96892123456", "expected_e164": "+96892123456", "is_valid_mobile": true}
+{"country": "OM", "case": "arabic_digits_intl", "input": "٠٠٩٦٨٩٢١٢٣٤٥٦", "expected_e164": "+96892123456", "is_valid_mobile": true}
+{"country": "OM", "case": "hidden_direction_mark", "input": "‎+96892123456‏", "expected_e164": "+96892123456", "is_valid_mobile": true}
+{"country": "OM", "case": "parentheses", "input": "(+968) 92123456", "expected_e164": "+96892123456", "is_valid_mobile": true}
+{"country": "OM", "case": "too_short", "input": "9212345", "expected_e164": "", "is_valid_mobile": false}
+{"country": "OM", "case": "too_long", "input": "921234560", "expected_e164": "", "is_valid_mobile": false}
+{"country": "OM", "case": "not_a_number", "input": "لا يوجد", "expected_e164": "", "is_valid_mobile": false}

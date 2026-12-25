@@ -1,0 +1,45 @@
+{
+  "name": "abdelhamed-commerce-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for online stores in Egypt and the GCC: phone and city normalization, ad match data, tafqeet and COD profit.",
+  "type": "module",
+  "bin": {
+    "abdelhamed-commerce-mcp": "src/index.js"
+  },
+  "files": [
+    "src",
+    "data",
+    "NOTICE"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "arabic",
+    "egypt",
+    "saudi-arabia",
+    "gcc",
+    "ecommerce",
+    "conversions-api",
+    "tafqeet",
+    "cash-on-delivery"
+  ],
+  "author": "Ahmed Abdelhamed (https://ahmed-abdelhamed.com/)",
+  "license": "MIT",
+  "homepage": "https://ahmed-abdelhamed.com/en/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elalmy/abdelhamed-commerce-mcp.git"
+  },
+  "bugs": "https://github.com/elalmy/abdelhamed-commerce-mcp/issues",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  }
+}
